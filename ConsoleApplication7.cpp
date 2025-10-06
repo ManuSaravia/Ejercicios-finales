@@ -78,11 +78,11 @@ using namespace std;
 int main() {
 	double lado;
 	
-	cout << "Ingresa la longitud del lado del hexágono: ";
+	cout << "Ingresa la longitud del lado del hexagono: ";
 	cin >> lado;
 
 	double area = (3 * sqrt(3) / 2) * lado * lado;
-	cout << "El área del hexágono es: " << area << endl;
+	cout << "El area del hexagono es: " << area << endl;
 
 	return 0;
 }
